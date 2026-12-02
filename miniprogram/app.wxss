@@ -1,0 +1,116 @@
+page {
+  background:#fcfaf4;
+  color:#24231f;
+  font-family:"Arial Rounded MT Bold",-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;
+  font-size:28rpx}
+view,text,input,textarea {
+  box-sizing:border-box}
+button {
+  font-size:26rpx;
+  font-weight:600;
+  border-radius:22rpx;
+  margin:0;
+  background:#eeeae1;
+  color:#25241f;
+  line-height:2.9}
+button::after {
+  border:0}
+button[disabled] {
+  opacity:.45}
+button.primary {
+  background:#25241f;
+  color:#fcfaf4}
+button.danger {
+  background:#f8ded6;
+  color:#8d392b}
+button.small {
+  font-size:23rpx;
+  padding:0 22rpx;
+  line-height:2.7}
+input,textarea {
+  background:#fffdf8;
+  border:2rpx solid #ded9cd;
+  border-radius:18rpx;
+  padding:22rpx;
+  width:100%;
+  font-size:28rpx;
+  color:#25241f}
+textarea {
+  height:180rpx}
+text {
+  word-break:break-word}
+.muted {
+  color:#716f65}
+.pill {
+  display:inline-block;
+  padding:8rpx 16rpx;
+  background:#fcfaf4aa;
+  border:1rpx solid #25241f25;
+  border-radius:40rpx;
+  font-size:21rpx;
+  color:#37372c;
+  white-space:nowrap;
+  font-weight:500}
+.pill.cancelled {
+  background:#e8e3db;
+  color:#7b736b}
+.pill.completed {
+  background:#d9edb8}
+.pill.absent {
+  background:#f8ded6}
+.row {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16rpx}
+.stack {
+  display:flex;
+  flex-direction:column;
+  gap:12rpx}
+.flex {
+  flex:1;
+  min-width:0}
+.title {
+  font-size:31rpx;
+  font-weight:700;
+  line-height:1.4;
+  letter-spacing:-.5rpx}
+.body {
+  line-height:1.8;
+  white-space:pre-wrap}
+.sub {
+  font-size:23rpx;
+  color:#736f64;
+  line-height:1.8}
+.space {
+  margin-top:24rpx}
+.actions {
+  display:flex;
+  flex-wrap:wrap;
+  gap:14rpx}
+.actions button {
+  flex:1;
+  min-width:170rpx}
+.empty {
+  padding:64rpx 20rpx;
+  text-align:center;
+  color:#827d6f;
+  line-height:1.8}
+.card {
+  background:#fffef9;
+  border:2rpx solid #e7e2d8;
+  border-radius:28rpx;
+  padding:30rpx;
+  margin-bottom:20rpx}
+.section {
+  margin:38rpx 0 22rpx;
+  font-size:32rpx;
+  font-weight:700}
+.line {
+  padding:24rpx 0;
+  border-bottom:2rpx dashed #ddd6c6}
+.line:last-child {
+  border:0}
+.accent {
+  color:#29271f;
+  font-weight:700}

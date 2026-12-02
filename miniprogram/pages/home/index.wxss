@@ -1,0 +1,813 @@
+.shell {
+  padding:28rpx 34rpx 190rpx;
+  max-width:1000rpx;
+  margin:auto}
+.demo {
+  font-size:20rpx;
+  color:#817a69;
+  margin-bottom:25rpx;
+  text-align:center;
+  letter-spacing:1rpx}
+.masthead {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:32rpx}
+.brand {
+  display:flex;
+  align-items:center;
+  gap:10rpx;
+  font-weight:800;
+  font-size:30rpx;
+  letter-spacing:-1rpx}
+.brand-en {
+  font-size:20rpx;
+  letter-spacing:-.3rpx;
+  font-weight:600;
+  margin-left:5rpx}
+.brand-ball {
+  width:30rpx;
+  height:30rpx;
+  border:2.5rpx solid #25241f;
+  border-radius:50%;
+  background:#d5f578;
+  position:relative;
+  overflow:hidden;
+  transform:rotate(-30deg)}
+.brand-ball::after {
+  content:'';
+  position:absolute;
+  left:9rpx;
+  top:-5rpx;
+  width:24rpx;
+  height:34rpx;
+  border:2rpx solid #25241f;
+  border-radius:50%}
+.club-stamp {
+  font-size:17rpx;
+  letter-spacing:1rpx;
+  border:1.5rpx solid #28271f;
+  border-radius:30rpx;
+  padding:9rpx 13rpx}
+.heading-row {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:relative;
+  gap:10rpx}
+.heading {
+  font-size:58rpx;
+  font-weight:850;
+  line-height:1.28;
+  letter-spacing:-3rpx}
+.heading-second {
+  font-size:65rpx}
+.heading-dot {
+  color:#9eabed;
+  margin-left:5rpx}
+.hello-sticker {
+  margin-right:22rpx;
+  width:118rpx;
+  height:118rpx;
+  background:#f7b6dc;
+  border:2rpx solid #29271f;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  font-size:28rpx;
+  font-weight:700;
+  transform:rotate(13deg);
+  position:relative;
+  flex-shrink:0;
+  box-shadow:5rpx 5rpx 0 #28271f}
+.sticker-spark {
+  position:absolute;
+  top:-30rpx;
+  right:-24rpx;
+  font-size:56rpx;
+  color:#283d99;
+  transform:rotate(-15deg);
+  font-weight:400}
+.date-note {
+  font-size:22rpx;
+  color:#716c61;
+  margin-top:18rpx;
+  letter-spacing:.5rpx}
+.date-divider {
+  margin:0 16rpx;
+  color:#aaa18c}
+.hero {
+  padding:34rpx;
+  border-radius:30rpx;
+  background:#d6f58c;
+  color:#24231f;
+  position:relative;
+  overflow:hidden}
+.today-hero {
+  min-height:310rpx;
+  border:2rpx solid #24231f;
+  box-shadow:0 6rpx 0 #24231f;
+  display:flex;
+  align-items:center}
+.hero-copy {
+  position:relative;
+  z-index:2;
+  width:62%}
+.eyebrow {
+  font-size:17rpx;
+  letter-spacing:1.8rpx;
+  font-weight:700}
+.hero-number {
+  font-size:104rpx;
+  font-weight:800;
+  line-height:1.2;
+  letter-spacing:-6rpx;
+  margin:6rpx 0}
+.number-unit {
+  font-size:24rpx;
+  letter-spacing:0;
+  margin-left:15rpx;
+  font-weight:500}
+.hero-caption {
+  font-size:22rpx;
+  margin:6rpx 0 17rpx}
+.hero-tag {
+  display:inline-block;
+  background:#fcfaf4;
+  border:1.5rpx solid #25241f;
+  border-radius:30rpx;
+  padding:8rpx 15rpx;
+  font-size:19rpx;
+  transform:rotate(-3deg)}
+.hero-art {
+  position:absolute;
+  right:12rpx;
+  top:28rpx;
+  width:260rpx;
+  height:240rpx}
+.court-line {
+  position:absolute;
+  width:260rpx;
+  height:180rpx;
+  right:-60rpx;
+  bottom:-105rpx;
+  border:2rpx solid #8ca442;
+  border-radius:50%;
+  transform:rotate(-30deg)}
+.floating-spark {
+  position:absolute;
+  font-weight:400}
+.spark-one {
+  font-size:43rpx;
+  right:8rpx;
+  bottom:7rpx;
+  color:#313d96}
+.spark-two {
+  font-size:31rpx;
+  left:15rpx;
+  top:12rpx}
+.hello-bubble {
+  position:absolute;
+  right:34rpx;
+  top:-7rpx;
+  font-family:Georgia,serif;
+  font-size:28rpx;
+  font-style:italic;
+  transform:rotate(8deg)}
+.stats {
+  display:flex;
+  gap:14rpx;
+  margin-top:29rpx}
+.stat {
+  flex:1;
+  border:1.5rpx solid #e4dece;
+  background:#f0ebdf;
+  border-radius:23rpx;
+  padding:20rpx 15rpx;
+  position:relative}
+.stat:nth-child(2) {
+  background:#eee9fc}
+.stat:nth-child(3) {
+  background:#f9e3ea}
+.stat-number {
+  font-size:43rpx;
+  font-weight:750;
+  display:block;
+  line-height:1.2;
+  margin-bottom:8rpx;
+  letter-spacing:-2rpx}
+.stat .sub {
+  font-size:20rpx;
+  color:#5d584d}
+.section-row {
+  display:flex;
+  justify-content:space-between;
+  align-items:center}
+.section-note {
+  font-size:16rpx;
+  font-weight:500;
+  letter-spacing:1rpx;
+  color:#89816e}
+.quick {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:15rpx}
+.quick button {
+  position:relative;
+  text-align:left;
+  line-height:1.4;
+  padding:22rpx 24rpx;
+  border:1.5rpx solid #24231f;
+  border-radius:23rpx;
+  font-size:28rpx;
+  font-weight:700;
+  min-width:0}
+.quick .quick-private {
+  background:#adbafa}
+.quick .quick-group {
+  background:#f5b9de}
+.quick-icon {
+  display:block;
+  position:absolute;
+  top:12rpx;
+  right:18rpx;
+  font-size:45rpx;
+  font-weight:400;
+  line-height:1}
+.quick-en {
+  display:block;
+  font-size:15rpx;
+  letter-spacing:1rpx;
+  margin-top:10rpx;
+  font-weight:500}
+.quick .quick-small {
+  background:transparent;
+  text-align:center;
+  padding:15rpx 8rpx;
+  font-size:22rpx;
+  border-color:#ddd5c5}
+.lesson-card {
+  position:relative;
+  border:0;
+  border-left:7rpx solid #b4bee9;
+  background:#f0eee6;
+  border-radius:10rpx 23rpx 23rpx 10rpx;
+  padding:27rpx 26rpx}
+.lesson-card:nth-child(even) {
+  border-left-color:#e5a4ce;
+  background:#f5eaf0}
+.lesson-card .title {
+  font-size:29rpx}
+.lesson-card .sub.space {
+  margin-top:16rpx}
+.avatar {
+  width:86rpx;
+  height:92rpx;
+  border-radius:35% 48% 34% 45%;
+  background:#cde997;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:33rpx;
+  font-weight:700;
+  flex-shrink:0;
+  position:relative;
+  transform:rotate(-6deg)}
+.avatar-1 {
+  background:#f4bada;
+  transform:rotate(5deg);
+  border-radius:45% 37% 45% 34%}
+.avatar-2 {
+  background:#afbdf7}
+.avatar-flower {
+  position:absolute;
+  right:-8rpx;
+  bottom:-10rpx;
+  font-size:30rpx;
+  color:#25241f}
+.student-card {
+  border:0;
+  background:#f0eddf;
+  padding:29rpx 25rpx}
+.student-card:nth-child(even) {
+  background:#eeebf8}
+.hours {
+  font-size:44rpx;
+  font-weight:750;
+  text-align:right;
+  letter-spacing:-2rpx}
+.group-card {
+  background:#d7ef99;
+  border:0;
+  padding:28rpx;
+  overflow:hidden;
+  position:relative;
+  box-shadow:0 4rpx 0 #b4c67f}
+.group-color-1 {
+  background:#f3bce0;
+  box-shadow:0 4rpx 0 #d3a0bf}
+.group-color-2 {
+  background:#b1bff9;
+  box-shadow:0 4rpx 0 #94a0cd}
+.group-card-top {
+  display:flex;
+  align-items:center;
+  justify-content:space-between}
+.group-card-content {
+  position:relative;
+  min-height:180rpx;
+  display:flex;
+  align-items:center}
+.group-copy {
+  width:73%;
+  position:relative;
+  z-index:1}
+.group-copy .title {
+  font-size:34rpx;
+  max-width:350rpx}
+.group-copy .sub {
+  color:#575c40;
+  font-size:22rpx}
+.group-bottom {
+  border-top:2rpx dashed #25241f40;
+  padding-top:22rpx}
+.group-bottom .accent {
+  font-size:40rpx;
+  letter-spacing:-1rpx}
+.price-unit {
+  font-size:21rpx;
+  font-weight:400}
+.badge {
+  font-size:22rpx;
+  font-weight:600;
+  background:#fcfaf4a6;
+  border:1rpx solid #25241f30;
+  border-radius:30rpx;
+  padding:10rpx 20rpx}
+.nav {
+  position:fixed;
+  bottom:calc(22rpx + env(safe-area-inset-bottom));
+  left:28rpx;
+  right:28rpx;
+  display:flex;
+  background:#fffef8;
+  border:2rpx solid #25241f;
+  border-radius:80rpx;
+  box-shadow:0 5rpx 0 #25241f;
+  padding:16rpx 9rpx;
+  z-index:5}
+.nav-item {
+  flex:1;
+  text-align:center;
+  color:#9e988b;
+  font-size:19rpx;
+  position:relative}
+.nav-item.active {
+  color:#25241f;
+  font-weight:700}
+.nav-icon {
+  width:60rpx;
+  height:44rpx;
+  margin:0 auto 6rpx;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:30rpx}
+.active .nav-icon {
+  background:#d6f58c}
+.nav-symbol {
+  width:24rpx;
+  height:24rpx;
+  border:3rpx solid currentColor;
+  position:relative;
+  border-radius:6rpx}
+.nav-home .nav-symbol {
+  width:21rpx;
+  height:20rpx;
+  border-radius:3rpx;
+  border-top:0;
+  transform:translateY(4rpx)}
+.nav-home .nav-symbol::before {
+  content:'';
+  position:absolute;
+  left:-2rpx;
+  top:-9rpx;
+  width:17rpx;
+  height:17rpx;
+  border-left:3rpx solid currentColor;
+  border-top:3rpx solid currentColor;
+  transform:rotate(45deg);
+  border-radius:3rpx}
+.nav-agenda .nav-symbol::after {
+  content:'';
+  position:absolute;
+  left:0;
+  right:0;
+  top:6rpx;
+  border-top:3rpx solid currentColor}
+.nav-students .nav-symbol {
+  border-radius:50%;
+  width:16rpx;
+  height:16rpx;
+  transform:translateY(-6rpx)}
+.nav-students .nav-symbol::after {
+  content:'';
+  position:absolute;
+  left:-9rpx;
+  top:17rpx;
+  width:28rpx;
+  height:10rpx;
+  border:3rpx solid currentColor;
+  border-bottom:0;
+  border-radius:16rpx 16rpx 0 0}
+.nav-groups .nav-symbol {
+  border-radius:50%;
+  transform:rotate(-30deg)}
+.nav-groups .nav-symbol::after {
+  content:'';
+  position:absolute;
+  left:6rpx;
+  top:-2rpx;
+  width:10rpx;
+  height:22rpx;
+  border-left:2rpx solid currentColor;
+  border-radius:50%}
+.mask {
+  position:fixed;
+  inset:0;
+  background:#28241e66;
+  z-index:20;
+  display:flex;
+  align-items:flex-end}
+.sheet {
+  width:100%;
+  max-height:88vh;
+  background:#fcfaf4;
+  border:2rpx solid #25241f;
+  border-bottom:0;
+  border-radius:36rpx 36rpx 0 0;
+  padding:30rpx 30rpx calc(40rpx + env(safe-area-inset-bottom));
+  overflow-y:auto}
+.sheet-head {
+  margin-bottom:28rpx;
+  border-bottom:2rpx dashed #dcd4c4;
+  padding-bottom:20rpx}
+.close {
+  font-size:33rpx;
+  width:58rpx;
+  height:58rpx;
+  text-align:center;
+  line-height:52rpx;
+  border:2rpx solid #25241f;
+  border-radius:50%;
+  background:#f4b9dc;
+  flex-shrink:0}
+.field {
+  margin:25rpx 0}
+.field-label {
+  display:block;
+  margin-bottom:12rpx;
+  font-size:25rpx;
+  font-weight:600;
+  color:#5d5749}
+.picker {
+  background:#fffdf8;
+  padding:22rpx;
+  border:2rpx solid #ded9cd;
+  border-radius:18rpx}
+.form-mask {
+  z-index:30}
+.error {
+  background:#f8e1d8;
+  color:#8b3928}
+.public-shell {
+  padding-bottom:60rpx}
+.public-poster {
+  background:#293f9e;
+  border-radius:30rpx;
+  margin:25rpx 0 32rpx;
+  padding:24rpx 30rpx;
+  color:#dcfa90;
+  overflow:hidden;
+  position:relative}
+.poster-top,.poster-bottom {
+  display:flex;
+  justify-content:space-between;
+  font-size:16rpx;
+  letter-spacing:1.5rpx;
+  position:relative;
+  z-index:1}
+.poster-top {
+  padding-bottom:20rpx;
+  border-bottom:1rpx solid #d8ee8d50}
+.poster-title {
+  font-size:65rpx;
+  font-weight:800;
+  line-height:1.25;
+  margin-top:24rpx;
+  letter-spacing:-3rpx;
+  position:relative;
+  z-index:1}
+.poster-art {
+  height:220rpx;
+  position:relative;
+  margin-top:-20rpx}
+.poster-daisy {
+  font-size:125rpx;
+  color:#f3b8dd;
+  position:absolute;
+  left:3rpx;
+  bottom:25rpx;
+  line-height:1;
+  transform:rotate(12deg)}
+.poster-bubble {
+  position:absolute;
+  left:90rpx;
+  bottom:100rpx;
+  transform:rotate(-14deg);
+  font-size:23rpx;
+  border-radius:50%;
+  padding:14rpx 22rpx;
+  background:#c5e9d9;
+  color:#253c96;
+  z-index:2}
+.poster-bottom {
+  border-top:1rpx solid #d8ee8d50;
+  padding-top:18rpx}
+.public-course-title {
+  font-size:40rpx;
+  font-weight:750;
+  margin:22rpx 0;
+  letter-spacing:-1rpx}
+.public-meta {
+  background:#f0eddf;
+  border-radius:20rpx;
+  padding:22rpx;
+  margin-top:22rpx;
+  font-size:25rpx;
+  line-height:1.9}
+.public-info {
+  border:2rpx dashed #c7bfaa;
+  background:transparent}
+.public-price {
+  font-size:51rpx;
+  letter-spacing:-2rpx;
+  font-weight:750;
+  margin:10rpx 0}
+.privacy {
+  font-size:22rpx;
+  line-height:1.8;
+  color:#80796b;
+  padding:20rpx 0}
+.summary-label {
+  font-size:22rpx;
+  color:#82796b;
+  margin:24rpx 0 10rpx;
+  letter-spacing:1rpx}
+.public-shell .primary {
+  background:#d6f58c;
+  color:#24231f;
+  border:2rpx solid #24231f;
+  box-shadow:0 5rpx 0 #24231f}
+.public-shell .hello-sticker {
+  background:#d6f58c;
+  font-size:19rpx;
+  width:100rpx;
+  height:100rpx}
+.public-shell .heading {
+  font-size:49rpx}
+
+
+.sticker-english {
+  font-size:19rpx;
+  white-space:nowrap;
+  letter-spacing:-.5rpx}
+.shell {
+  padding-bottom:calc(190rpx + env(safe-area-inset-bottom))}
+.public-shell {
+  padding-bottom:60rpx}
+
+.sheet > button,.public-shell > button {
+  display:block;
+  width:100%}
+
+
+.record-switch {
+  display:flex;
+  gap:12rpx;
+  background:#eeeade;
+  padding:9rpx;
+  border-radius:24rpx;
+  margin:28rpx 0}
+.record-switch button {
+  flex:1;
+  background:transparent;
+  font-size:25rpx;
+  line-height:2.9}
+.record-switch .selected {
+  background:#d7ee9a;
+  border:1.5rpx solid #25241f;
+  box-shadow:0 3rpx 0 #25241f}
+.record-card {
+  background:#fffdf6;
+  border:2rpx solid #ddd3bc}
+.record-kind {
+  font-size:18rpx;
+  letter-spacing:1rpx;
+  color:#77705d}
+.record-label {
+  font-size:22rpx;
+  font-weight:700;
+  margin-top:25rpx;
+  margin-bottom:10rpx;
+  color:#7c6f50}
+.record-footer {
+  display:flex;
+  justify-content:space-between;
+  gap:16rpx;
+  font-size:21rpx;
+  color:#70634c;
+  border-top:2rpx dashed #dcd2bc;
+  padding-top:21rpx;
+  margin-top:26rpx}
+
+
+.archive-hint {
+  font-size:19rpx;
+  color:#827861;
+  margin-top:5rpx}
+.archive-pending {
+  background:#eeeaf7}
+.archive-edit {
+  font-weight:600;
+  color:#383623}
+
+
+
+/* The mascot is a tennis ball with a sports headband. */
+.buddy {
+  position:relative;
+  width:210rpx;
+  height:220rpx;
+  transform:rotate(7deg)}
+
+.tennis-body {
+  position:absolute;
+  left:23rpx;
+  top:27rpx;
+  width:167rpx;
+  height:167rpx;
+  border:3rpx solid #292720;
+  border-radius:50%;
+  background:#d4ed65;
+  overflow:hidden;
+  z-index:3;
+  box-shadow:inset -8rpx -9rpx 0 #b9d34b55}
+
+.tennis-seam {
+  position:absolute;
+  top:-17rpx;
+  width:102rpx;
+  height:206rpx;
+  border:5rpx solid #fffde6;
+  border-radius:50%;
+  transform:rotate(8deg)}
+.tennis-seam-left {
+  left:-69rpx}
+.tennis-seam-right {
+  right:-69rpx}
+
+.tennis-band {
+  position:absolute;
+  left:-3rpx;
+  top:22rpx;
+  width:171rpx;
+  height:28rpx;
+  background:#a4b1ed;
+  border-top:2rpx solid #292720;
+  border-bottom:2rpx solid #292720;
+  transform:rotate(-8deg)}
+.tennis-band-stripe {
+  position:absolute;
+  left:0;
+  right:0;
+  top:10rpx;
+  height:4rpx;
+  background:#fffbea}
+.tennis-band-knot {
+  position:absolute;
+  top:53rpx;
+  right:7rpx;
+  width:33rpx;
+  height:17rpx;
+  border:2.5rpx solid #292720;
+  border-radius:4rpx 70% 70% 4rpx;
+  background:#a4b1ed;
+  transform:rotate(23deg);
+  z-index:2}
+
+.tennis-eye {
+  position:absolute;
+  top:75rpx;
+  width:11rpx;
+  height:18rpx;
+  background:#292720;
+  border-radius:50%}
+.tennis-eye-left {
+  left:48rpx;
+  transform:rotate(-8deg)}
+.tennis-eye-right {
+  right:47rpx;
+  transform:rotate(8deg)}
+.tennis-blush {
+  position:absolute;
+  top:100rpx;
+  width:23rpx;
+  height:11rpx;
+  border-radius:50%;
+  background:#eda99a}
+.tennis-blush-left {
+  left:25rpx}
+.tennis-blush-right {
+  right:24rpx}
+.tennis-smile {
+  position:absolute;
+  left:63rpx;
+  top:104rpx;
+  width:37rpx;
+  height:24rpx;
+  background:#292720;
+  border:2.5rpx solid #292720;
+  border-radius:4rpx 4rpx 25rpx 25rpx;
+  transform:rotate(-5deg)}
+.tennis-smile::after {
+  content:'';
+  position:absolute;
+  bottom:1rpx;
+  left:9rpx;
+  width:19rpx;
+  height:8rpx;
+  border-radius:50% 50% 8rpx 8rpx;
+  background:#f0b1a5}
+
+.tennis-arm {
+  position:absolute;
+  top:101rpx;
+  width:43rpx;
+  height:52rpx;
+  border:3rpx solid #292720;
+  border-bottom:0;
+  border-radius:60% 60% 0 0;
+  z-index:2}
+.tennis-arm-left {
+  left:3rpx;
+  transform:rotate(-60deg)}
+.tennis-arm-right {
+  right:0;
+  top:80rpx;
+  transform:rotate(64deg)}
+.tennis-leg {
+  position:absolute;
+  bottom:4rpx;
+  width:17rpx;
+  height:35rpx;
+  border-right:3rpx solid #292720;
+  z-index:2}
+.tennis-leg::after {
+  content:'';
+  position:absolute;
+  bottom:-2rpx;
+  left:-8rpx;
+  width:32rpx;
+  height:17rpx;
+  border:2.5rpx solid #292720;
+  border-radius:50% 60% 25% 25%;
+  background:#fffdf1}
+.tennis-leg-left {
+  left:65rpx;
+  transform:rotate(15deg)}
+.tennis-leg-right {
+  right:59rpx;
+  transform:rotate(-14deg)}
+
+.buddy-main {
+  position:absolute;
+  top:24rpx;
+  left:23rpx;
+  transform:rotate(8deg)}
+.buddy-small {
+  transform:scale(.7) rotate(8deg);
+  position:absolute;
+  right:-18rpx;
+  top:0;
+  transform-origin:right center}
+.buddy-poster {
+  position:absolute;
+  right:33rpx;
+  bottom:6rpx;
+  transform:scale(1.13) rotate(8deg)}
+.group-color-1 .tennis-band,.group-color-1 .tennis-band-knot {
+  background:#eea2c7}
+.group-color-2 .tennis-band,.group-color-2 .tennis-band-knot {
+  background:#eeb590}
